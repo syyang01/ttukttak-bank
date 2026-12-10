@@ -98,13 +98,15 @@ function drawMoa(){
    R(28,26,1,1,p.eye);R(29,27,3,1,p.eye);R(32,26,1,1,p.eye);
    R(23,33,2,1,p.eye);
  }else{
-   // Gentle, slightly brighter eyes: rounded 4x6 silhouette and one muted catchlight.
-   // Preserve the narrow accountant glasses exactly.
-   for(const x of [17,29]){
+   // Slender, subtly diagonal eyes with a single soft catchlight.
+   // The narrow accountant glasses are intentionally unchanged.
+   for(const x of [16,28]){
      R(x+1,22,2,1,p.eye);
-     R(x,23,4,4,p.eye);
-     R(x+1,27,2,1,p.eye);
-     R(x+1,25,1,1,'#c6a188');
+     R(x+1,23,3,1,p.eye);
+     R(x+1,24,3,1,p.eye);
+     R(x+2,25,3,2,p.eye);
+     R(x+3,27,2,1,p.eye);
+     R(x+2,25,1,1,'#c6a188');
    }
    R(21,32,1,1,p.eye);R(26,32,1,1,p.eye);R(22,33,4,1,p.eye);R(23,34,2,1,p.roseDark);
  }
