@@ -89,8 +89,9 @@ function drawMoa(){
  R(12,31,3,1,p.rose);R(13,32,3,1,p.rose);R(33,31,3,1,p.rose);R(32,32,3,1,p.rose);
  const frame='#71584d';
  for(let x of [13,25]){
-   R(x+3,24,5,1,frame);
-   R(x+1,25,2,1,frame);R(x+8,25,2,1,frame);
+   R(x+3,23,5,1,frame);
+   R(x+1,24,2,1,frame);R(x+8,24,2,1,frame);
+   R(x,25,1,1,frame);R(x+10,25,1,1,frame);
    R(x,26,1,2,frame);R(x+10,26,1,2,frame);
    R(x+1,28,2,1,frame);R(x+8,28,2,1,frame);
    R(x+3,29,5,1,frame);
@@ -107,7 +108,14 @@ function drawMoa(){
    R(28,26,1,1,p.eye);R(29,27,3,1,p.eye);R(32,26,1,1,p.eye);
    R(23,33,2,1,p.eye);
  }else{
-   R(18,25,2,3,p.eye);R(30,25,2,3,p.eye);
+   // Soft rounded eyes, with a single catchlight and warm lower iris.
+   for(const x of [16,28]){
+     R(x+1,24,3,1,p.eye);
+     R(x,25,5,3,p.eye);
+     R(x+1,28,3,1,p.eye);
+     R(x+1,25,1,1,'#fff8e8');
+     R(x+2,27,2,1,'#96694f');
+   }
    R(21,32,1,1,p.eye);R(26,32,1,1,p.eye);R(22,33,4,1,p.eye);R(23,34,2,1,p.roseDark);
  }
  R(23,31,2,1,p.roseDark);
