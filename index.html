@@ -87,16 +87,6 @@ function drawMoa(){
  R(36,8,3,3,p.roseDark);R(37,8,1,2,p.rose);
  // Narrow oval accountant glasses with transparent lenses.
  R(12,31,3,1,p.rose);R(13,32,3,1,p.rose);R(33,31,3,1,p.rose);R(32,32,3,1,p.rose);
- const frame='#71584d';
- for(let x of [13,25]){
-   R(x+3,23,5,1,frame);
-   R(x+1,24,2,1,frame);R(x+8,24,2,1,frame);
-   R(x,25,1,1,frame);R(x+10,25,1,1,frame);
-   R(x,26,1,2,frame);R(x+10,26,1,2,frame);
-   R(x+1,28,2,1,frame);R(x+8,28,2,1,frame);
-   R(x+3,29,5,1,frame);
- }
- R(24,26,1,1,frame);R(11,26,2,1,frame);R(36,26,1,1,frame);
  if(f==='annoyed'){
    // Unimpressed sideways look over low, narrow lenses.
    R(16,22,4,1,p.eye);R(19,21,2,1,p.eye);R(29,23,4,1,p.eye);
@@ -108,16 +98,24 @@ function drawMoa(){
    R(28,26,1,1,p.eye);R(29,27,3,1,p.eye);R(32,26,1,1,p.eye);
    R(23,33,2,1,p.eye);
  }else{
-   // Soft rounded eyes, with a single catchlight and warm lower iris.
-   for(const x of [16,28]){
-     R(x+1,24,3,1,p.eye);
-     R(x,25,5,3,p.eye);
-     R(x+1,28,3,1,p.eye);
-     R(x+1,25,1,1,'#fff8e8');
-     R(x+2,27,2,1,'#96694f');
+   // Natural eyes: moderate 3x4 silhouette, solid dark brown, no sparkle.
+   for(const x of [17,29]){
+     R(x,23,2,1,p.eye);
+     R(x,24,3,2,p.eye);
+     R(x,26,3,1,p.eye);
+     R(x+1,27,2,1,p.eye);
    }
    R(21,32,1,1,p.eye);R(26,32,1,1,p.eye);R(22,33,4,1,p.eye);R(23,34,2,1,p.roseDark);
  }
+ const frame='#71584d';
+ for(let x of [13,25]){
+   R(x+3,24,5,1,frame);
+   R(x+1,25,2,1,frame);R(x+8,25,2,1,frame);
+   R(x,26,1,2,frame);R(x+10,26,1,2,frame);
+   R(x+1,28,2,1,frame);R(x+8,28,2,1,frame);
+   R(x+3,29,5,1,frame);
+ }
+ R(24,26,1,1,frame);R(11,26,2,1,frame);R(36,26,1,1,frame);
  R(23,31,2,1,p.roseDark);
  // Collar bow, paws and animated activities.
  R(21,38,6,3,p.roseDark);R(21,39,2,2,p.rose);R(25,39,2,2,p.rose);R(23,39,2,1,p.white);
