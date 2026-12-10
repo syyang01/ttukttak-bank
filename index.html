@@ -98,16 +98,20 @@ function drawMoa(){
    R(28,26,1,1,p.eye);R(29,27,3,1,p.eye);R(32,26,1,1,p.eye);
    R(23,33,2,1,p.eye);
  }else{
-   // Slender, subtly diagonal eyes with a single soft catchlight.
-   // The narrow accountant glasses are intentionally unchanged.
-   for(const x of [16,28]){
-     R(x+1,22,2,1,p.eye);
-     R(x+1,23,3,1,p.eye);
-     R(x+1,24,3,1,p.eye);
-     R(x+2,25,3,2,p.eye);
-     R(x+3,27,2,1,p.eye);
-     R(x+2,25,1,1,'#c6a188');
-   }
+   // Slender diagonal eyes, slightly wider left-right, with a small white sparkle.
+for(const x of [16,28]){
+  R(x,22,3,1,p.eye);
+  R(x,23,4,1,p.eye);
+  R(x,24,4,1,p.eye);
+  R(x+1,25,4,2,p.eye);
+  R(x+2,27,3,1,p.eye);
+
+  // warm lower tone
+  R(x+2,26,2,1,'#96694f');
+
+  // tiny white catchlight
+  R(x+1,24,1,1,'#fff8ee');
+}
    R(21,32,1,1,p.eye);R(26,32,1,1,p.eye);R(22,33,4,1,p.eye);R(23,34,2,1,p.roseDark);
  }
  const frame='#71584d';
